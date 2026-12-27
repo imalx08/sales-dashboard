@@ -61,6 +61,8 @@ sales-dashboard/
 └── README.md
 ```
 
+
+
 ## 🖼️ Screenshots
 
 > ✏️ Add one or two screenshots to a `docs/` folder and show them here:
@@ -77,7 +79,9 @@ sales-dashboard/
 ---
 
 <div align="center">
+  
 
 Built by [@imalx08](https://github.com/imalx08) ⭐ Star the repo if you like it!
+
 
 </div>
